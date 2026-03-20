@@ -1,0 +1,16 @@
+{
+  "name": "scraping-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "main": ".opencode/plugins/scraping-skill.js",
+  "description": "Intelligent web scraping decision engine for AI coding assistants",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/batuhansedir/scraping-skill.git"
+  },
+  "openclaw": {
+    "skills": ["skills/scraping"],
+    "extensions": []
+  }
+}

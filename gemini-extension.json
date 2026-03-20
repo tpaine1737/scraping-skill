@@ -1,0 +1,6 @@
+{
+  "name": "scraping-skill",
+  "description": "Intelligent web scraping decision engine with 4-level escalation and 8 specialized agents. Generates ready-to-run Python scripts.",
+  "version": "1.0.0",
+  "contextFileName": "GEMINI.md"
+}

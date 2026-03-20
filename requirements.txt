@@ -1,0 +1,30 @@
+# ── Level 1: HTTP + HTML parsing (always needed) ──────────────────────────────
+requests
+httpx[http2]
+beautifulsoup4
+lxml
+
+# ── Level 2: TLS fingerprint evasion ──────────────────────────────────────────
+curl-cffi
+tls-client
+fake-useragent
+
+# ── Level 3: Anti-bot browsers ────────────────────────────────────────────────
+scrapling
+scrapling-enhanced @ file:///Users/batuhansedir/Desktop/scrapling-enhanced  # local — Firefox/Camoufox C++ fingerprinting
+camoufox[geoip]
+nodriver
+botasaurus
+DrissionPage
+playwright-stealth
+playwright
+
+# ── CAPTCHA resolution ────────────────────────────────────────────────────────
+pytesseract
+easyocr
+capsolver           # preferred — Cloudflare Turnstile, reCAPTCHA v2/v3, hCaptcha
+twocaptcha-captcha  # alternative paid service
+anticaptchaofficial # anti-captcha paid service
+
+# ── Output + scheduling ───────────────────────────────────────────────────────
+schedule

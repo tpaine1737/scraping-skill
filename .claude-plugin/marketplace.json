@@ -1,0 +1,14 @@
+{
+  "name": "scraping-skill-dev",
+  "owner": {
+    "name": "batuhansedir"
+  },
+  "plugins": [
+    {
+      "name": "scraping-skill",
+      "description": "Intelligent web scraping decision engine with 4-level escalation and 8 specialized agents",
+      "version": "1.0.0",
+      "source": "./"
+    }
+  ]
+}

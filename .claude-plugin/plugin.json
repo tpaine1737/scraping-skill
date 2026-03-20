@@ -1,0 +1,13 @@
+{
+  "name": "scraping-skill",
+  "description": "Scrape any website — handles anti-bot, pagination, CAPTCHAs, and proxies automatically. Just describe what you need.",
+  "version": "1.0.0",
+  "author": {
+    "name": "batuhansedir",
+    "email": ""
+  },
+  "homepage": "https://github.com/batuhansedir/scraping-skill",
+  "repository": "https://github.com/batuhansedir/scraping-skill",
+  "license": "MIT",
+  "keywords": ["scraping", "web-scraping", "anti-bot", "playwright", "python", "data-extraction", "proxy", "captcha"]
+}

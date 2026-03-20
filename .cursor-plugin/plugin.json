@@ -1,0 +1,16 @@
+{
+  "name": "scraping-skill",
+  "displayName": "Scraping Skill",
+  "description": "Intelligent web scraping decision engine with 4-level escalation and 8 specialized agents",
+  "version": "1.0.0",
+  "author": {
+    "name": "",
+    "email": ""
+  },
+  "homepage": "https://github.com/batuhansedir/scraping-skill",
+  "repository": "https://github.com/batuhansedir/scraping-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/"
+}

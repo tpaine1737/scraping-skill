@@ -1,0 +1,41 @@
+{
+  "id": "scraping-skill",
+  "name": "Scraping Skill",
+  "description": "Intelligent web scraping decision engine. Analyzes targets, picks optimal method via 4-level escalation (HTTP → TLS evasion → anti-bot tools → proxies), and generates ready-to-run Python scripts. 8 specialized agents handle recon, anti-bot, pagination, CAPTCHA, proxies, and output.",
+  "version": "1.0.0",
+  "skills": [
+    "skills/scraping"
+  ],
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "defaultDelay": {
+        "type": "number",
+        "description": "Default delay between requests in seconds",
+        "default": 2
+      },
+      "defaultOutputFormat": {
+        "type": "string",
+        "enum": ["json", "csv", "markdown", "raw"],
+        "description": "Default output format for scraped data",
+        "default": "json"
+      },
+      "profilesDir": {
+        "type": "string",
+        "description": "Directory to store site profiles and fingerprints",
+        "default": ".scraping"
+      }
+    }
+  },
+  "uiHints": {
+    "defaultDelay": {
+      "label": "Default Request Delay (seconds)"
+    },
+    "defaultOutputFormat": {
+      "label": "Default Output Format"
+    },
+    "profilesDir": {
+      "label": "Profiles Directory"
+    }
+  }
+}

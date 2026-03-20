@@ -1,0 +1,7 @@
+.scraping/
+node_modules/
+*.pyc
+__pycache__/
+.env
+.DS_Store
+.playwright-mcp/
